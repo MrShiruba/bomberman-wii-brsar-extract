@@ -1,4 +1,4 @@
-# brsar-sfx
+# Bomberman Blast (Wii) – .brsar sound extractor
 
 Extract every sound of a Wii game from its NW4R sound archive (`.brsar`): sound
 effects, jingles and music.
